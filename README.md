@@ -11,8 +11,6 @@
   <a href="https://www.linkedin.com/in/sukratsingh"><img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:24je0702@iitism.ac.in"><img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://pypi.org/project/joinlens/"><img src="https://img.shields.io/badge/PyPI-181717?style=flat-square&logo=pypi&logoColor=white" alt="PyPI"/></a>
-  <a href="https://codeforces.com/profile/Sukrat_Singh"><img src="https://img.shields.io/badge/Codeforces-181717?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="https://leetcode.com/u/Sukrat_Singh"><img src="https://img.shields.io/badge/LeetCode-181717?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 </p>
 
 </div>
