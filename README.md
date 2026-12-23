@@ -1,24 +1,90 @@
-# Sukrat Singh
+<div align="center">
 
-**B.Tech, Computer Science and Engineering · IIT (ISM) Dhanbad (2024–2028)**
+<h1>Sukrat Singh Kushwaha</h1>
 
-Interested in ML systems, software reliability, and open-source engineering. I build developer tools, implement ML fundamentals from scratch, and investigate reproducibility and correctness in software systems.
+<p>
+  <b>ML Systems · Data &amp; Query Tooling · Software Reliability</b><br/>
+  B.Tech Computer Science &amp; Engineering — IIT (ISM) Dhanbad
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/sukratsingh) · [Email](mailto:24je0702@iitism.ac.in)
+<p>
+  <a href="https://www.linkedin.com/in/sukratsingh"><img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:24je0702@iitism.ac.in"><img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://pypi.org/project/joinlens/"><img src="https://img.shields.io/badge/PyPI-181717?style=flat-square&logo=pypi&logoColor=white" alt="PyPI"/></a>
+  <a href="https://codeforces.com/profile/Sukrat_Singh"><img src="https://img.shields.io/badge/Codeforces-181717?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://leetcode.com/u/Sukrat_Singh"><img src="https://img.shields.io/badge/LeetCode-181717?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+</p>
 
-## Open-source contributions
+</div>
 
-- **[KubeEdge Ianvs](https://github.com/kubeedge/ianvs)** — Submitted [PR #1075](https://github.com/kubeedge/ianvs/pull/1075) to preserve runner-reported execution time for sandbox failures.
-- **[Krkn](https://github.com/krkn-chaos/krkn)** — Submitted [PR #1775](https://github.com/krkn-chaos/krkn/pull/1775) to preserve individual resiliency scores across repeated chaos scenario executions.
+---
 
-## Selected projects
+I build from-scratch machine learning internals, deterministic developer tooling, and fault-tolerant inference systems. Most of my work sits at the intersection of **first-principles implementation**, **controlled empirical evaluation**, and **production reliability**.
 
-- **[JoinLens](https://github.com/Sukrat-Singh/JoinLens)** · [PyPI](https://pypi.org/project/joinlens/) — Dependency-free Python CLI that predicts CSV join cardinality and identifies duplicate-key expansion without materializing the join.
-- **[Bengio Character LM](https://github.com/Sukrat-Singh/bengio-char-lm)** — Character-level adaptation of Bengio et al. (2003), implemented in PyTorch.
-- **[Minimal Autograd Engine](https://github.com/Sukrat-Singh/minimal_autograd_engine)** — From-scratch reverse-mode automatic differentiation using dynamic computational graphs.
+---
 
-## Technical skills
+## Featured Engineering Work
 
-Python · C++ · SQL · PyTorch · NumPy · Git · Docker · Linux
+### [MicroLM Lab](https://github.com/Sukrat-Singh/microlm-lab) · `PyTorch` `CUDA` `Transformers`
+Controlled experimental framework for studying scaling, normalization (`RMSNorm` vs. `LayerNorm`), and training efficiency in decoder-only language models under fixed token budgets.
+- Built from raw PyTorch tensor ops and autograd: **causal MHA, RoPE, SwiGLU, weight tying**, and a **2,048-vocab byte-level BPE** tokenizer.
+- Evaluated 3 model scales (**0.66M–3.74M params**) across fixed **1,048,576-target** runs on TinyStories, tracking validation cross-entropy, perplexity, gradient norms, throughput, and peak VRAM.
+- **Best controlled run (Tesla T4):** `39.04` validation perplexity · `101,572` targets/sec peak throughput.
 
-**Problem solving:** [LeetCode](https://leetcode.com/u/Sukrat_Singh) · [Codeforces](https://codeforces.com/profile/Sukrat_Singh)
+### [JoinLens](https://github.com/Sukrat-Singh/JoinLens) · [PyPI](https://pypi.org/project/joinlens/) · `Python` `CLI` `Database Systems`
+Dependency-free Python CLI (`pip install joinlens`) that predicts CSV join cardinality and catches duplicate-key fan-out **without materializing the join**.
+- Computes exact output cardinality for `INNER`, `LEFT`, `RIGHT`, and `FULL OUTER` joins mathematically via key-multiplicity analysis.
+- Diagnoses `1:1`, `1:N`, and `M:N` relationships, duplicate keys, missing/unmatched records, and formatting mismatches before expensive pipelines blow up.
+- Zero third-party runtime dependencies; verified across multiple Python versions with `pytest`.
+
+### ChaosML *(In Development)* · `AsyncIO` `llama.cpp` `GGUF` `Linux`
+Reliability engineering harness for measuring how infrastructure faults degrade local LLM inference performance, stream integrity, and recovery.
+- Instruments **TTFT**, inter-event latency, end-to-end throughput, and success rates against OpenAI-compatible `llama.cpp` endpoints (quantized Qwen models).
+- Injects synthetic failure modes—connection drops, timeouts, malformed payloads, and missing stream termination markers—alongside CPU calibration and resource monitoring.
+
+---
+
+## Foundations & Applied ML
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**Minimal Autograd Engine**](https://github.com/Sukrat-Singh/minimal_autograd_engine) | Reverse-mode automatic differentiation over dynamic scalar computation graphs with topological backprop and gradient accumulation. | Python |
+| [**Bengio Character LM**](https://github.com/Sukrat-Singh/bengio-char-lm) | Character-level implementation of Bengio et al. (2003) with learned embeddings, context-window batching, and temperature/top-k sampling. | PyTorch, Python |
+| **Chat with Research Paper** | RAG pipeline for querying academic PDFs with page-level source citations via semantic vector search. | LangChain, ChromaDB, Hugging Face, Streamlit |
+
+---
+
+## Open Source
+
+Active in cloud-native AI and resilience ecosystems. Only primary ongoing repositories are listed below; all other contributions are tracked live via GitHub search.
+
+- **[KubeEdge Ianvs](https://github.com/kubeedge/ianvs)** — Distributed AI benchmarking and evaluation framework.
+- **[Krkn](https://github.com/krkn-chaos/krkn)** — Kubernetes chaos engineering and system resilience testing.
+
+> **Live Contribution Index:**
+> [Merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASukrat-Singh&type=pullrequests) ·
+> [All PRs](https://github.com/search?q=is%3Apr+author%3ASukrat-Singh&type=pullrequests) ·
+> [Issues](https://github.com/search?q=is%3Aissue+author%3ASukrat-Singh&type=issues)
+
+---
+
+## Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, SQL |
+| **ML & Numerics** | PyTorch, NumPy, CUDA, Hugging Face, llama.cpp |
+| **Systems & Tooling** | Linux, Docker, Git, AsyncIO, Pytest, ChromaDB |
+
+---
+
+## GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sukrat-Singh&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukrat-Singh&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=8b949e" height="150" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sukrat-Singh&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Contribution Activity Graph" />
+</div>
