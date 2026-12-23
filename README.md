@@ -81,10 +81,22 @@ Active in cloud-native AI and resilience ecosystems. Only primary ongoing reposi
 ## GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sukrat-Singh&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukrat-Singh&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=8b949e" height="150" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
+    <img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" width="100%" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sukrat-Singh&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/1-repos-per-language.svg" />
+    <img alt="Top Languages" src="./profile-summary-card-output/default/1-repos-per-language.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
+    <img alt="GitHub Stats" src="./profile-summary-card-output/default/3-stats.svg" width="49%" />
+  </picture>
 </div>
