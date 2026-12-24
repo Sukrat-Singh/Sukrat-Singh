@@ -35,7 +35,7 @@ Dependency-free Python CLI (`pip install joinlens`) that predicts CSV join cardi
 - Diagnoses `1:1`, `1:N`, and `M:N` relationships, duplicate keys, missing/unmatched records, and formatting mismatches before expensive pipelines blow up.
 - Zero third-party runtime dependencies; verified across multiple Python versions with `pytest`.
 
-### ChaosML *(In Development)* · `AsyncIO` `llama.cpp` `GGUF` `Linux`
+### ChaosML · `AsyncIO` `llama.cpp` `GGUF` `Linux`
 Reliability engineering harness for measuring how infrastructure faults degrade local LLM inference performance, stream integrity, and recovery.
 - Instruments **TTFT**, inter-event latency, end-to-end throughput, and success rates against OpenAI-compatible `llama.cpp` endpoints (quantized Qwen models).
 - Injects synthetic failure modes—connection drops, timeouts, malformed payloads, and missing stream termination markers—alongside CPU calibration and resource monitoring.
